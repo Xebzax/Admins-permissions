@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin Permissions — mngti apple ke</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0B5FFF;--muted:#6B7280}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter;background:#fff;color:#111827;display:flex}
+.sidebar{width:250px;background:#f8f9fc;padding:24px;border-right:1px solid #e5e7eb}
+.main{flex:1;padding:28px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:18px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:12px;border-bottom:1px solid #f3f4f6}
+.checkbox{transform:scale(1.1)}
+.btn{padding:8px 12px;background:var(--primary);color:#fff;border-radius:8px;text-decoration:none}
+</style>
+</head>
+<body>
+<aside class="sidebar"><div style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span> ke</div></aside>
+<main class="main">
+  <h2 style="font-family:Poppins">Permissions Matrix</h2>
+  <div class="card">
+    <table class="table">
+      <thead>
+        <tr><th>Permission</th><th>Super Admin</th><th>Manager</th><th>Support</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>View Orders</td><td><input class="checkbox" type="checkbox" checked/></td><td><input class="checkbox" type="checkbox" checked/></td><td><input class="checkbox" type="checkbox"/></td></tr>
+        <tr><td>Edit Products</td><td><input class="checkbox" type="checkbox" checked/></td><td><input class="checkbox" type="checkbox" checked/></td><td><input class="checkbox" type="checkbox"/></td></tr>
+        <tr><td>Manage Settings</td><td><input class="checkbox" type="checkbox" checked/></td><td><input class="checkbox" type="checkbox"/></td><td><input class="checkbox" type="checkbox"/></td></tr>
+      </tbody>
+    </table>
+    <div style="margin-top:12px"><a class="btn" href="#">Save Permissions</a></div>
+  </div>
+</main>
+</body>
+</html>
